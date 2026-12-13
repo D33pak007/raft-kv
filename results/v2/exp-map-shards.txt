@@ -1,0 +1,20 @@
+== mapShards=1
+  RESULT   ops=1,000,000 in 11.71s = 85,394 ops/s | latency us p50=3,604 p90=9,598 p99=47,945 p99.9=143,393 max=151,491 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 192,824 us (3 events, 74 us handling) | iterations >20ms: 25
+          leaseReads=0 elections=1 | worst loop iteration 144,239 us (19 events, 141,952 us handling) | iterations >20ms: 26
+          leaseReads=0 elections=0 | worst loop iteration 169,659 us (2 events, 12 us handling) | iterations >20ms: 24
+== mapShards=64
+  RESULT   ops=1,000,000 in 16.26s = 61,492 ops/s | latency us p50=5,568 p90=12,627 p99=51,129 p99.9=270,508 max=530,541 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 426,520 us (47 events, 425,752 us handling) | iterations >20ms: 33
+          leaseReads=0 elections=0 | worst loop iteration 488,074 us (1 events, 488,001 us handling) | iterations >20ms: 38
+          leaseReads=0 elections=0 | worst loop iteration 390,900 us (1 events, 390,894 us handling) | iterations >20ms: 32
+== mapShards=1
+  RESULT   ops=1,000,000 in 11.35s = 88,127 ops/s | latency us p50=3,351 p90=9,218 p99=46,185 p99.9=142,622 max=244,088 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 131,278 us (191 events, 43 us handling) | iterations >20ms: 26
+          leaseReads=0 elections=0 | worst loop iteration 146,766 us (1 events, 13 us handling) | iterations >20ms: 21
+          leaseReads=0 elections=0 | worst loop iteration 143,457 us (1 events, 143,441 us handling) | iterations >20ms: 30
+== mapShards=64
+  RESULT   ops=1,000,000 in 14.49s = 69,014 ops/s | latency us p50=4,787 p90=10,919 p99=69,311 p99.9=230,067 max=266,383 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 244,139 us (1 events, 244,030 us handling) | iterations >20ms: 24
+          leaseReads=0 elections=1 | worst loop iteration 244,278 us (1 events, 244,273 us handling) | iterations >20ms: 31
+          leaseReads=0 elections=0 | worst loop iteration 279,512 us (17 events, 3,090 us handling) | iterations >20ms: 31

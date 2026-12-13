@@ -1,0 +1,8 @@
+  kill 1: SIGKILL leader node 0, restarted in 201 ms (READY node=0 recoveredEntries=18906 recoveryMs=57)
+  kill 2: SIGKILL leader node 2, restarted in 292 ms (READY node=2 recoveredEntries=106427 recoveryMs=107)
+  kill 3: SIGKILL leader node 0, restarted in 315 ms (READY node=0 recoveredEntries=268 recoveryMs=159)
+  kill 4: SIGKILL leader node 2, restarted in 366 ms (READY node=2 recoveredEntries=89951 recoveryMs=207)
+  kill 5: SIGKILL leader node 0, restarted in 594 ms (READY node=0 recoveredEntries=174211 recoveryMs=338)
+  RESULT   unavailability (us): [429711, 596943, 574343, 968904, 905430] | median=596,943 us
+  RESULT   5 leader SIGKILLs | write unavailability ms: [429, 596, 574, 968, 905] | median=596 max=968
+  RESULT   acknowledged writes=442,532, verified by read-back: missing=0 wrong=0, client retries=10,100

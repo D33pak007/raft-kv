@@ -1,0 +1,7 @@
+cluster=3 nodes, leader=1, ops=200,000, value=100B, clients=1 x window 8, keyspace=200,000, reads=0%
+  RESULT   ops=200,000 in 22.61s = 8,845 ops/s | latency us p50=671 p90=1,178 p99=4,767 p99.9=15,469 max=61,780 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=64,163 -> 3.1 writes per fsync (group commit)
+  node 0: role=FOLLOWER commit=200001 applied=200001 snapshots=0 log=200001 disk=33,488,571 bytes
+  node 1: role=LEADER commit=200001 applied=200001 snapshots=0 log=200001 disk=33,488,550 bytes
+  node 2: role=FOLLOWER commit=200001 applied=200001 snapshots=0 log=200001 disk=33,488,571 bytes

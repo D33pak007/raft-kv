@@ -1,0 +1,14 @@
+PASS  elects exactly one leader (3 and 5 nodes)                                       1557 ms
+PASS  replicates 2,000 writes and all replicas converge                                304 ms
+      (new leader elected 294 ms after crash)
+PASS  leader crash: new leader keeps all committed data                               1664 ms
+PASS  isolated leader steps down; majority keeps committing                            521 ms
+PASS  full-cluster crash + restart recovers state from WAL                            1699 ms
+PASS  snapshots compact the log; lagging node catches up via InstallSnapshot           259 ms
+PASS  torn/corrupt WAL tail is detected and truncated on restart                       520 ms
+PASS  client sessions make retried writes exactly-once                                 239 ms
+PASS  stale leader in a minority cannot serve reads                                   1912 ms
+PASS  PreVote: rejoining partitioned node does not disrupt the leader                 2691 ms
+PASS  uncommitted entries of a deposed leader are overwritten                          465 ms
+
+11 passed, 0 failed

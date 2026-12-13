@@ -1,0 +1,40 @@
+== fsyncDelayUs=0 parallelAppend=true run=1 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 7.76s = 12,888 ops/s | latency us p50=437 p90=758 p99=4,046 p99.9=9,295 max=23,578 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=0 parallelAppend=true run=2 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 7.60s = 13,164 ops/s | latency us p50=419 p90=762 p99=4,037 p99.9=9,301 max=17,416 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=0 parallelAppend=false run=1 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 9.43s = 10,608 ops/s | latency us p50=561 p90=926 p99=4,317 p99.9=8,478 max=16,461 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=0 parallelAppend=false run=2 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 9.52s = 10,504 ops/s | latency us p50=584 p90=906 p99=4,257 p99.9=9,227 max=19,397 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=1000 parallelAppend=true run=1 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 32.68s = 3,060 ops/s | latency us p50=2,682 p90=3,994 p99=5,734 p99.9=9,864 max=20,235 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=1000 parallelAppend=true run=2 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 33.03s = 3,028 ops/s | latency us p50=2,661 p90=4,032 p99=5,890 p99.9=11,213 max=26,086 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=1000 parallelAppend=false run=1 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 49.87s = 2,005 ops/s | latency us p50=3,943 p90=5,457 p99=7,210 p99.9=11,914 max=20,595 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=1000 parallelAppend=false run=2 (low load: 1 conn x 8)
+  RESULT   ops=100,000 in 50.20s = 1,992 ops/s | latency us p50=3,948 p90=5,494 p99=7,548 p99.9=14,510 max=36,884 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== fsyncDelayUs=1000 parallelAppend=true run=1 (high load: 8 conns x 64)
+  RESULT   ops=1,000,000 in 17.54s = 57,017 ops/s | latency us p50=6,961 p90=10,819 p99=53,259 p99.9=186,171 max=253,333 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=6,408 -> 156.1 writes per fsync (group commit)
+== fsyncDelayUs=1000 parallelAppend=true run=2 (high load: 8 conns x 64)
+  RESULT   ops=1,000,000 in 17.72s = 56,446 ops/s | latency us p50=7,034 p90=11,286 p99=57,550 p99.9=201,114 max=227,292 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=6,453 -> 155.0 writes per fsync (group commit)
+== fsyncDelayUs=1000 parallelAppend=false run=1 (high load: 8 conns x 64)
+  RESULT   ops=1,000,000 in 19.17s = 52,178 ops/s | latency us p50=7,938 p90=11,969 p99=50,065 p99.9=154,050 max=197,874 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,160 -> 122.5 writes per fsync (group commit)
+== fsyncDelayUs=1000 parallelAppend=false run=2 (high load: 8 conns x 64)
+  RESULT   ops=1,000,000 in 19.59s = 51,041 ops/s | latency us p50=8,177 p90=11,915 p99=51,844 p99.9=169,988 max=205,819 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,164 -> 122.5 writes per fsync (group commit)

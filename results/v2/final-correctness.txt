@@ -1,0 +1,33 @@
+== RaftTests run 1
+13 passed, 0 failed
+== RaftTests run 2
+13 passed, 0 failed
+== RaftTests run 3
+13 passed, 0 failed
+== Chaos: ReadIndex reads, nemesis = partitions + crashes + leader transfers + 3% loss (60 s each)
+transfers=8 leaseReads=0 LINEARIZABLE + CONVERGED | ops=12591 (writes=5068 reads=5004 cas=2519) nemesis=91 (crashes=11 partitions=27) elections=3 snapshots=11 installSnapshot=4 msgs=92298 dropped=4371 
+transfers=12 leaseReads=0 LINEARIZABLE + CONVERGED | ops=15365 (writes=6158 reads=6100 cas=3107) nemesis=89 (crashes=8 partitions=34) elections=21 snapshots=48 installSnapshot=15 msgs=125426 dropped=6559 
+transfers=18 leaseReads=0 LINEARIZABLE + CONVERGED | ops=14665 (writes=5930 reads=5755 cas=2980) nemesis=88 (crashes=12 partitions=28) elections=14 snapshots=21 installSnapshot=9 msgs=116979 dropped=5561 
+transfers=16 leaseReads=0 LINEARIZABLE + CONVERGED | ops=16137 (writes=6405 reads=6497 cas=3235) nemesis=87 (crashes=9 partitions=25) elections=17 snapshots=46 installSnapshot=10 msgs=128103 dropped=5964 
+transfers=11 leaseReads=0 LINEARIZABLE + CONVERGED | ops=13651 (writes=5463 reads=5402 cas=2786) nemesis=84 (crashes=11 partitions=25) elections=14 snapshots=26 installSnapshot=9 msgs=104002 dropped=4882 
+transfers=7 leaseReads=0 LINEARIZABLE + CONVERGED | ops=13029 (writes=5235 reads=5212 cas=2582) nemesis=86 (crashes=10 partitions=23) elections=12 snapshots=32 installSnapshot=8 msgs=96113 dropped=5550 
+== Chaos: LEASE reads (60 s each)
+transfers=8 leaseReads=979 LINEARIZABLE + CONVERGED | ops=16285 (writes=6513 reads=6519 cas=3253) nemesis=91 (crashes=11 partitions=27) elections=2 snapshots=9 installSnapshot=5 msgs=83930 dropped=4223 
+transfers=12 leaseReads=4563 LINEARIZABLE + CONVERGED | ops=19321 (writes=7741 reads=7677 cas=3903) nemesis=89 (crashes=8 partitions=34) elections=23 snapshots=61 installSnapshot=17 msgs=111173 dropped=6297 
+transfers=17 leaseReads=1724 LINEARIZABLE + CONVERGED | ops=17038 (writes=6810 reads=6849 cas=3379) nemesis=86 (crashes=12 partitions=26) elections=13 snapshots=31 installSnapshot=9 msgs=94784 dropped=4480 
+transfers=16 leaseReads=3531 LINEARIZABLE + CONVERGED | ops=20639 (writes=8239 reads=8280 cas=4120) nemesis=87 (crashes=9 partitions=25) elections=19 snapshots=59 installSnapshot=14 msgs=118960 dropped=5697 
+== Chaos: CheckQuorum off, correct code (40 s)
+transfers=11 leaseReads=0 LINEARIZABLE + CONVERGED | ops=8522 (writes=3338 reads=3438 cas=1746) nemesis=60 (crashes=6 partitions=16) elections=7 snapshots=28 installSnapshot=6 msgs=66645 dropped=4609 
+transfers=8 leaseReads=0 LINEARIZABLE + CONVERGED | ops=9927 (writes=3992 reads=3949 cas=1986) nemesis=60 (crashes=6 partitions=22) elections=9 snapshots=40 installSnapshot=8 msgs=88855 dropped=5282 
+transfers=11 leaseReads=0 LINEARIZABLE + CONVERGED | ops=10647 (writes=4207 reads=4284 cas=2156) nemesis=59 (crashes=8 partitions=15) elections=9 snapshots=27 installSnapshot=7 msgs=82718 dropped=4276 
+== Checker validation: CheckQuorum off + INJECTED stale-read bug (40 s)
+FAILED | ops=2772 (writes=1107 reads=1113 cas=552) nemesis=60 (crashes=6 partiti
+LINEARIZABLE + CONVERGED | ops=13094 (writes=5256 reads=5223 cas=2615) nemesis=5
+LINEARIZABLE + CONVERGED | ops=14051 (writes=5711 reads=5523 cas=2817) nemesis=5
+LINEARIZABLE + CONVERGED | ops=12207 (writes=4856 reads=4886 cas=2465) nemesis=5
+LINEARIZABLE + CONVERGED | ops=16000 (writes=6364 reads=6419 cas=3217) nemesis=5
+LINEARIZABLE + CONVERGED | ops=9113 (writes=3622 reads=3750 cas=1741) nemesis=56
+FAILED | ops=3520 (writes=1423 reads=1384 cas=713) nemesis=60 (crashes=6 partiti
+LINEARIZABLE + CONVERGED | ops=14553 (writes=5757 reads=5832 cas=2964) nemesis=5
+LINEARIZABLE + CONVERGED | ops=13848 (writes=5525 reads=5547 cas=2776) nemesis=5
+== DONE

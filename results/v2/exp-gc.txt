@@ -1,0 +1,26 @@
+== GC: -XX:+UseG1GC run=1
+  RESULT   ops=1,000,000 in 11.66s = 85,755 ops/s | latency us p50=3,566 p90=9,855 p99=44,134 p99.9=128,230 max=219,181 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== GC: -XX:+UseG1GC run=2
+  RESULT   ops=1,000,000 in 11.45s = 87,367 ops/s | latency us p50=3,455 p90=9,317 p99=45,991 p99.9=156,279 max=181,526 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== GC: -XX:+UseG1GC -XX:MaxGCPauseMillis=20 run=1
+  RESULT   ops=1,000,000 in 12.34s = 81,066 ops/s | latency us p50=3,542 p90=10,722 p99=51,166 p99.9=140,867 max=216,291 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== GC: -XX:+UseG1GC -XX:MaxGCPauseMillis=20 run=2
+  RESULT   ops=1,000,000 in 14.15s = 70,664 ops/s | latency us p50=4,119 p90=12,358 p99=58,862 p99.9=119,112 max=180,783 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== GC: -XX:+UseZGC -XX:+ZGenerational run=1
+  RESULT   ops=1,000,000 in 12.76s = 78,364 ops/s | latency us p50=4,085 p90=10,507 p99=35,486 p99.9=238,633 max=400,957 | errors=199610
+  leader stable: false (term 1 -> 2, role now FOLLOWER)
+== GC: -XX:+UseZGC -XX:+ZGenerational run=2
+  RESULT   ops=1,000,000 in 13.84s = 72,236 ops/s | latency us p50=4,175 p90=11,602 p99=33,829 p99.9=265,155 max=308,452 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== 50-100 ms election timeout WITH generational ZGC (does the spurious election disappear?)
+  RESULT   ops=1,000,000 in 5.70s = 175,540 ops/s | latency us p50=1,659 p90=5,795 p99=14,465 p99.9=54,441 max=170,489 | errors=799982
+  leader stable: false (term 2 -> 3, role now FOLLOWER)
+  RESULT   ops=1,000,000 in 6.49s = 154,190 ops/s | latency us p50=1,575 p90=7,430 p99=18,249 p99.9=82,561 max=106,337 | errors=780987
+  leader stable: false (term 2 -> 8, role now FOLLOWER)
+== 50-100 ms with G1 again (repeat)
+  RESULT   ops=1,000,000 in 7.48s = 133,731 ops/s | latency us p50=1,892 p90=6,938 p99=34,340 p99.9=105,137 max=187,156 | errors=582334
+  leader stable: false (term 2 -> 5, role now FOLLOWER)

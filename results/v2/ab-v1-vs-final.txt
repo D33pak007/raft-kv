@@ -1,0 +1,24 @@
+== out-v1 1M writes run 1
+  RESULT   ops=1,000,000 in 15.76s = 63,452 ops/s | latency us p50=4,698 p90=12,740 p99=67,580 p99.9=211,083 max=274,023 | errors=0
+== out 1M writes run 1
+  RESULT   ops=1,000,000 in 11.22s = 89,156 ops/s | latency us p50=3,263 p90=8,741 p99=54,235 p99.9=164,210 max=184,000 | errors=0
+== out-v1 1M writes run 2
+  RESULT   ops=1,000,000 in 15.60s = 64,106 ops/s | latency us p50=4,752 p90=12,516 p99=62,405 p99.9=189,725 max=237,877 | errors=0
+== out 1M writes run 2
+  RESULT   ops=1,000,000 in 10.93s = 91,502 ops/s | latency us p50=3,269 p90=9,439 p99=44,782 p99.9=121,654 max=155,376 | errors=0
+== out-v1 1M writes run 3
+  RESULT   ops=1,000,000 in 16.15s = 61,912 ops/s | latency us p50=5,005 p90=13,181 p99=63,532 p99.9=232,778 max=270,038 | errors=0
+== out 1M writes run 3
+  RESULT   ops=1,000,000 in 11.57s = 86,448 ops/s | latency us p50=3,541 p90=9,221 p99=48,026 p99.9=174,148 max=213,735 | errors=0
+== out-v1 low-load writes run 1
+  RESULT   ops=200,000 in 19.01s = 10,519 ops/s | latency us p50=597 p90=906 p99=4,140 p99.9=10,309 max=34,162 | errors=0
+== out low-load writes run 1
+  RESULT   ops=200,000 in 13.64s = 14,665 ops/s | latency us p50=410 p90=681 p99=3,176 p99.9=9,583 max=34,425 | errors=0
+== out-v1 low-load writes run 2
+  RESULT   ops=200,000 in 18.04s = 11,089 ops/s | latency us p50=558 p90=869 p99=3,879 p99.9=10,560 max=23,168 | errors=0
+== out low-load writes run 2
+  RESULT   ops=200,000 in 13.02s = 15,365 ops/s | latency us p50=395 p90=646 p99=3,017 p99.9=8,859 max=52,811 | errors=0
+== out-v1 90% reads
+  RESULT   ops=1,000,000 in 6.92s = 144,514 ops/s | latency us p50=2,399 p90=3,938 p99=20,012 p99.9=141,330 max=157,680 | errors=0
+== out 90% reads
+  RESULT   ops=1,000,000 in 5.88s = 170,104 ops/s | latency us p50=2,135 p90=3,866 p99=14,145 p99.9=112,618 max=178,293 | errors=0

@@ -1,0 +1,26 @@
+checker self-test passed; seed=1 duration=60s
+LINEARIZABLE + CONVERGED | ops=12565 (writes=5034 reads=5042 cas=2489) nemesis=85 (crashes=9 partitions=32) elections=9 snapshots=20 installSnapshot=7 msgs=102387 dropped=5507
+checker self-test passed; seed=7 duration=60s
+LINEARIZABLE + CONVERGED | ops=10246 (writes=4110 reads=4065 cas=2071) nemesis=85 (crashes=10 partitions=31) elections=16 snapshots=19 installSnapshot=8 msgs=74491 dropped=4267
+checker self-test passed; seed=2024 duration=60s
+LINEARIZABLE + CONVERGED | ops=10976 (writes=4350 reads=4361 cas=2265) nemesis=87 (crashes=13 partitions=36) elections=13 snapshots=22 installSnapshot=9 msgs=84613 dropped=5566
+checker self-test passed; seed=99 duration=60s
+LINEARIZABLE + CONVERGED | ops=14235 (writes=5760 reads=5612 cas=2863) nemesis=88 (crashes=13 partitions=37) elections=10 snapshots=19 installSnapshot=9 msgs=110157 dropped=6990
+checker self-test passed; seed=123 duration=60s
+LINEARIZABLE + CONVERGED | ops=14911 (writes=5942 reads=5919 cas=3050) nemesis=87 (crashes=9 partitions=31) elections=11 snapshots=28 installSnapshot=14 msgs=108138 dropped=5718
+checker self-test passed; seed=42 duration=60s
+LINEARIZABLE + CONVERGED | ops=13978 (writes=5658 reads=5583 cas=2737) nemesis=82 (crashes=10 partitions=29) elections=7 snapshots=30 installSnapshot=11 msgs=105617 dropped=5645
+== CheckQuorum off, correct code
+LINEARIZABLE + CONVERGED | ops=9208 (writes=3623 reads=3734 cas=1851) nemesis=57 (crashes=6 partitions=26) elections=6 snapshots=18 installSnapshot=8 msgs=81784 dropped=4709
+LINEARIZABLE + CONVERGED | ops=7129 (writes=2835 reads=2897 cas=1397) nemesis=56 (crashes=5 partitions=26) elections=6 snapshots=13 installSnapshot=6 msgs=52464 dropped=3438
+LINEARIZABLE + CONVERGED | ops=9269 (writes=3756 reads=3677 cas=1836) nemesis=59 (crashes=10 partitions=25) elections=4 snapshots=17 installSnapshot=4 msgs=76031 dropped=5862
+== CheckQuorum off, INJECTED stale-read bug (must FAIL)
+LINEARIZABLE + CONVERGED | ops=12125 (writes=4823 reads=4861 cas=2441) nemesis=57 (crashes=6 partitions=26) elections=4 snapshots=29 installSnapshot=7 msgs=75758 dropped=4417
+LINEARIZABLE + CONVERGED | ops=9708 (writes=3918 reads=3880 cas=1910) nemesis=56 (crashes=5 partitions=25) elections=2 snapshots=23 installSnapshot=3 msgs=50714 dropped=3114
+FAILED | ops=8797 (writes=3535 reads=3532 cas=1730) nemesis=59 (crashes=10 partitions=25) elections=7 snapshots=17 installSnapshot=6 msgs=68921 dropped=5548 :: key2: no valid linearization for 2956 ops
+LINEARIZABLE + CONVERGED | ops=10033 (writes=4066 reads=3985
+FAILED | ops=2946 (writes=1184 reads=1194 cas=568) nemesis=5
+LINEARIZABLE + CONVERGED | ops=10869 (writes=4254 reads=4349
+LINEARIZABLE + CONVERGED | ops=11186 (writes=4480 reads=4429
+FAILED | ops=3115 (writes=1224 reads=1258 cas=633) nemesis=5
+LINEARIZABLE + CONVERGED | ops=11127 (writes=4438 reads=4467

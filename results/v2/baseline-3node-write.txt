@@ -1,0 +1,6 @@
+  RESULT   ops=1,000,000 in 14.75s = 67,816 ops/s | latency us p50=4,446 p90=12,230 p99=59,981 p99.9=162,261 max=264,268 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  RESULT   ops=1,000,000 in 15.48s = 64,608 ops/s | latency us p50=4,610 p90=12,539 p99=69,506 p99.9=199,130 max=225,126 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  RESULT   ops=1,000,000 in 15.32s = 65,267 ops/s | latency us p50=4,254 p90=12,421 p99=70,174 p99.9=222,041 max=239,833 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)

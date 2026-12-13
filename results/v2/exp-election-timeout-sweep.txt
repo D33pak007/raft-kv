@@ -1,0 +1,30 @@
+== election timeout 50-100 ms, heartbeat 10 ms
+  RESULT   unavailability (us): [79069, 160571, 72470] | median=79,069 us
+  RESULT   3 leader SIGKILLs | write unavailability ms: [79, 160, 72] | median=79 max=160
+  RESULT   acknowledged writes=257,045, verified by read-back: missing=0 wrong=0, client retries=734
+  RESULT   ops=1,000,000 in 8.47s = 117,999 ops/s | latency us p50=2,653 p90=7,359 p99=37,558 p99.9=133,796 max=155,049 | errors=399518
+  leader stable: false (term 1 -> 2, role now FOLLOWER)
+== election timeout 100-200 ms, heartbeat 17 ms
+  RESULT   unavailability (us): [171834, 307721, 308845] | median=307,721 us
+  RESULT   3 leader SIGKILLs | write unavailability ms: [171, 307, 308] | median=307 max=308
+  RESULT   acknowledged writes=273,018, verified by read-back: missing=0 wrong=0, client retries=2,119
+  RESULT   ops=1,000,000 in 10.92s = 91,596 ops/s | latency us p50=3,202 p90=8,902 p99=53,871 p99.9=137,147 max=178,260 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== election timeout 150-300 ms, heartbeat 25 ms
+  RESULT   unavailability (us): [207532, 501418, 212022] | median=212,022 us
+  RESULT   3 leader SIGKILLs | write unavailability ms: [207, 501, 212] | median=212 max=501
+  RESULT   acknowledged writes=267,947, verified by read-back: missing=0 wrong=0, client retries=2,502
+  RESULT   ops=1,000,000 in 12.55s = 79,708 ops/s | latency us p50=3,737 p90=10,353 p99=51,823 p99.9=140,986 max=200,900 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== election timeout 300-600 ms, heartbeat 50 ms
+  RESULT   unavailability (us): [375707, 929544, 851025] | median=851,025 us
+  RESULT   3 leader SIGKILLs | write unavailability ms: [375, 929, 851] | median=851 max=929
+  RESULT   acknowledged writes=251,283, verified by read-back: missing=0 wrong=0, client retries=6,296
+  RESULT   ops=1,000,000 in 10.81s = 92,543 ops/s | latency us p50=3,092 p90=8,677 p99=45,836 p99.9=179,944 max=269,070 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== election timeout 1000-2000 ms, heartbeat 167 ms
+  RESULT   unavailability (us): [1764980, 1465246, 1759939] | median=1,759,939 us
+  RESULT   3 leader SIGKILLs | write unavailability ms: [1764, 1465, 1759] | median=1759 max=1764
+  RESULT   acknowledged writes=194,610, verified by read-back: missing=0 wrong=0, client retries=14,768
+  RESULT   ops=1,000,000 in 11.76s = 85,019 ops/s | latency us p50=3,555 p90=9,324 p99=48,616 p99.9=184,574 max=206,820 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)

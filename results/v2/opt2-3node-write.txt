@@ -1,0 +1,9 @@
+  RESULT   ops=1,000,000 in 12.12s = 82,531 ops/s | latency us p50=3,683 p90=9,423 p99=51,492 p99.9=183,042 max=261,087 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=9,245 -> 108.2 writes per fsync (group commit)
+  RESULT   ops=1,000,000 in 12.61s = 79,310 ops/s | latency us p50=3,689 p90=9,483 p99=62,319 p99.9=196,262 max=230,270 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,726 -> 114.6 writes per fsync (group commit)
+  RESULT   ops=1,000,000 in 10.98s = 91,058 ops/s | latency us p50=3,085 p90=8,540 p99=59,038 p99.9=124,605 max=211,023 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,478 -> 118.0 writes per fsync (group commit)

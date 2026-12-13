@@ -1,0 +1,18 @@
+== leaseReads=false run=1 : 1M reads (100%), 8 conns x 64
+  RESULT   ops=1,000,000 in 2.75s = 363,021 ops/s | latency us p50=998 p90=2,286 p99=6,656 p99.9=9,719 max=24,128 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== leaseReads=false run=2 : 1M reads (100%), 8 conns x 64
+  RESULT   ops=1,000,000 in 3.30s = 303,153 ops/s | latency us p50=1,346 p90=2,253 p99=5,992 p99.9=9,786 max=46,632 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== leaseReads=true run=1 : 1M reads (100%), 8 conns x 64
+  RESULT   ops=1,000,000 in 2.39s = 418,976 ops/s | latency us p50=872 p90=1,812 p99=6,150 p99.9=10,185 max=29,955 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== leaseReads=true run=2 : 1M reads (100%), 8 conns x 64
+  RESULT   ops=1,000,000 in 2.59s = 386,040 ops/s | latency us p50=926 p90=2,094 p99=6,329 p99.9=14,267 max=78,075 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== leaseReads=false : 200k reads, low load 1 conn x 8
+  RESULT   ops=200,000 in 3.57s = 56,041 ops/s | latency us p50=103 p90=167 p99=402 p99.9=4,705 max=63,066 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+== leaseReads=true : 200k reads, low load 1 conn x 8
+  RESULT   ops=200,000 in 2.24s = 89,195 ops/s | latency us p50=53 p90=94 p99=196 p99.9=5,177 max=38,308 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)

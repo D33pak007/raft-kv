@@ -1,0 +1,7 @@
+out/
+out-v1/
+target/
+data/
+*.tmp
+__pycache__/
+STUDY-GUIDE.md

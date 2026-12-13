@@ -1,0 +1,24 @@
+cluster=3 nodes, leader=0, ops=1,000,000, value=100B, clients=8 x window 64, keyspace=1,000,000, reads=0%
+  RESULT   ops=1,000,000 in 11.66s = 85,782 ops/s | latency us p50=3,483 p90=9,000 p99=50,545 p99.9=183,122 max=270,384 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (2528 ms in background) log=198893 disk=98,458,903 bytes
+          leaseReads=0 elections=1 | worst loop iteration 195,706 us (3 events, 195,566 us handling) | iterations >20ms: 29
+          worst phases: fsync 80,319 us | apply 69,494 us | snapshot capture 4,858 us | snapshot install 114,529 us
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2784 ms in background) log=198893 disk=98,458,903 bytes
+          leaseReads=0 elections=0 | worst loop iteration 200,934 us (1 events, 30 us handling) | iterations >20ms: 29
+          worst phases: fsync 55,550 us | apply 194,236 us | snapshot capture 11,916 us | snapshot install 90,867 us
+  node 2: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2813 ms in background) log=198513 disk=98,414,323 bytes
+          leaseReads=0 elections=0 | worst loop iteration 179,903 us (1 events, 30 us handling) | iterations >20ms: 29
+          worst phases: fsync 138,122 us | apply 176,683 us | snapshot capture 25,453 us | snapshot install 77,571 us
+cluster=3 nodes, leader=0, ops=1,000,000, value=100B, clients=8 x window 64, keyspace=1,000,000, reads=0%
+  RESULT   ops=1,000,000 in 12.92s = 77,420 ops/s | latency us p50=3,812 p90=10,307 p99=56,078 p99.9=164,511 max=189,289 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (2537 ms in background) log=199675 disk=98,459,798 bytes
+          leaseReads=0 elections=1 | worst loop iteration 184,824 us (36 events, 11 us handling) | iterations >20ms: 31
+          worst phases: fsync 111,932 us | apply 184,280 us | snapshot capture 43,288 us | snapshot install 56,321 us
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (3336 ms in background) log=199675 disk=98,459,798 bytes
+          leaseReads=0 elections=0 | worst loop iteration 236,324 us (1 events, 30 us handling) | iterations >20ms: 30
+          worst phases: fsync 236,269 us | apply 131,008 us | snapshot capture 11,944 us | snapshot install 65,866 us
+  node 2: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (3250 ms in background) log=199675 disk=98,459,798 bytes
+          leaseReads=0 elections=0 | worst loop iteration 374,883 us (5 events, 58 us handling) | iterations >20ms: 35
+          worst phases: fsync 364,406 us | apply 137,822 us | snapshot capture 55,626 us | snapshot install 61,476 us

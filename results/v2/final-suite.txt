@@ -1,0 +1,103 @@
+##### fsync
+fsync (4 KiB append + force): p50=86us p99=140us max=1419us
+##### 3-node 1M writes run 1
+  RESULT   ops=1,000,000 in 10.32s = 96,911 ops/s | latency us p50=2,971 p90=8,616 p99=48,461 p99.9=116,235 max=162,157 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,747 -> 114.3 writes per fsync (group commit)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (2432 ms in background) log=199840 disk=98,503,130 bytes
+          worst phases: fsync 52,405 us | apply 91,544 us | snapshot capture 8,912 us | snapshot install 69,616 us | worst iteration used 32324 us of CPU
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2623 ms in background) log=199840 disk=98,503,130 bytes
+          worst phases: fsync 89,588 us | apply 133,138 us | snapshot capture 11,110 us | snapshot install 99,666 us | worst iteration used 286 us of CPU
+  node 2: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2346 ms in background) log=199840 disk=98,503,130 bytes
+          worst phases: fsync 174,940 us | apply 104,295 us | snapshot capture 13,453 us | snapshot install 48,920 us | worst iteration used 117 us of CPU
+##### 3-node 1M writes run 2
+  RESULT   ops=1,000,000 in 10.46s = 95,636 ops/s | latency us p50=3,138 p90=8,730 p99=44,082 p99.9=107,941 max=156,220 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,957 -> 111.6 writes per fsync (group commit)
+  node 0: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2632 ms in background) log=199303 disk=98,430,748 bytes
+          worst phases: fsync 76,805 us | apply 164,267 us | snapshot capture 14,531 us | snapshot install 54,986 us | worst iteration used 374 us of CPU
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2196 ms in background) log=190288 disk=97,387,380 bytes
+          worst phases: fsync 52,772 us | apply 185,700 us | snapshot capture 104,993 us | snapshot install 46,269 us | worst iteration used 1217 us of CPU
+  node 2: role=LEADER commit=1000001 applied=1000001 snapshots=4 (1645 ms in background) log=199421 disk=98,444,309 bytes
+          worst phases: fsync 77,584 us | apply 98,288 us | snapshot capture 3,495 us | snapshot install 50,506 us | worst iteration used 27624 us of CPU
+##### 3-node 1M writes run 3
+  RESULT   ops=1,000,000 in 10.48s = 95,444 ops/s | latency us p50=3,143 p90=9,060 p99=39,461 p99.9=111,648 max=166,265 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,788 -> 113.8 writes per fsync (group commit)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (2138 ms in background) log=199352 disk=98,405,632 bytes
+          worst phases: fsync 101,910 us | apply 41,862 us | snapshot capture 36,669 us | snapshot install 39,210 us | worst iteration used 239 us of CPU
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2551 ms in background) log=199352 disk=98,405,632 bytes
+          worst phases: fsync 103,714 us | apply 98,674 us | snapshot capture 19,797 us | snapshot install 42,476 us | worst iteration used 29189 us of CPU
+  node 2: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2393 ms in background) log=199352 disk=98,405,632 bytes
+          worst phases: fsync 85,074 us | apply 112,013 us | snapshot capture 14,524 us | snapshot install 68,361 us | worst iteration used 21634 us of CPU
+##### 5-node 1M writes run 1
+  RESULT   ops=1,000,000 in 14.76s = 67,753 ops/s | latency us p50=4,164 p90=12,827 p99=58,814 p99.9=217,148 max=326,289 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=9,584 -> 104.3 writes per fsync (group commit)
+          worst phases: fsync 69,661 us | apply 87,222 us | snapshot capture 8,509 us | snapshot install 137,715 us | worst iteration used 282 us of CPU
+          worst phases: fsync 180,844 us | apply 171,886 us | snapshot capture 13,498 us | snapshot install 84,135 us | worst iteration used 323 us of CPU
+          worst phases: fsync 63,247 us | apply 161,683 us | snapshot capture 96,866 us | snapshot install 99,754 us | worst iteration used 29419 us of CPU
+          worst phases: fsync 147,077 us | apply 240,294 us | snapshot capture 150,597 us | snapshot install 94,457 us | worst iteration used 69053 us of CPU
+          worst phases: fsync 154,625 us | apply 199,364 us | snapshot capture 22,252 us | snapshot install 96,461 us | worst iteration used 66759 us of CPU
+##### 5-node 1M writes run 2
+  RESULT   ops=1,000,000 in 17.52s = 57,093 ops/s | latency us p50=5,318 p90=14,304 p99=69,712 p99.9=244,535 max=326,870 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=9,571 -> 104.5 writes per fsync (group commit)
+          worst phases: fsync 133,118 us | apply 128,331 us | snapshot capture 36,005 us | snapshot install 136,795 us | worst iteration used 26930 us of CPU
+          worst phases: fsync 170,479 us | apply 144,928 us | snapshot capture 19,284 us | snapshot install 166,966 us | worst iteration used 59272 us of CPU
+          worst phases: fsync 134,225 us | apply 198,429 us | snapshot capture 77,379 us | snapshot install 117,246 us | worst iteration used 30317 us of CPU
+          worst phases: fsync 169,964 us | apply 183,992 us | snapshot capture 18,267 us | snapshot install 97,928 us | worst iteration used 45649 us of CPU
+          worst phases: fsync 236,545 us | apply 243,451 us | snapshot capture 17,307 us | snapshot install 148,203 us | worst iteration used 728 us of CPU
+##### 3-node 90% reads (ReadIndex)
+  RESULT   ops=1,000,000 in 5.62s = 178,046 ops/s | latency us p50=2,154 p90=3,428 p99=14,532 p99.9=48,670 max=357,062 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### 3-node 90% reads (lease)
+  RESULT   ops=1,000,000 in 4.77s = 209,746 ops/s | latency us p50=1,508 p90=4,320 p99=12,656 p99.9=132,865 max=165,015 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### 3-node 100% reads (ReadIndex)
+  RESULT   ops=1,000,000 in 2.67s = 375,153 ops/s | latency us p50=961 p90=1,811 p99=7,037 p99.9=13,690 max=51,957 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### 3-node 100% reads (lease)
+  RESULT   ops=1,000,000 in 2.18s = 458,558 ops/s | latency us p50=832 p90=1,531 p99=5,718 p99.9=13,609 max=89,292 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### low-load writes
+  RESULT   ops=200,000 in 15.01s = 13,322 ops/s | latency us p50=460 p90=759 p99=3,356 p99.9=8,248 max=28,900 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### low-load reads (ReadIndex)
+  RESULT   ops=200,000 in 4.28s = 46,772 ops/s | latency us p50=118 p90=195 p99=522 p99.9=5,551 max=30,937 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### low-load reads (lease)
+  RESULT   ops=200,000 in 1.86s = 107,418 ops/s | latency us p50=38 p90=75 p99=129 p99.9=3,990 max=48,438 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+##### planned transfer x10
+  transfer 1: leader 1 -> 2, admin call returned OK after 5.0 ms
+  transfer 2: leader 2 -> 0, admin call returned OK after 10.1 ms
+  transfer 3: leader 0 -> 1, admin call returned OK after 4.9 ms
+  transfer 4: leader 1 -> 2, admin call returned OK after 6.1 ms
+  transfer 5: leader 2 -> 0, admin call returned OK after 5.6 ms
+  transfer 6: leader 0 -> 1, admin call returned OK after 2.0 ms
+  transfer 7: leader 1 -> 2, admin call returned OK after 1.4 ms
+  transfer 8: leader 2 -> 0, admin call returned OK after 1.7 ms
+  transfer 9: leader 0 -> 1, admin call returned OK after 1.8 ms
+  transfer 10: leader 1 -> 2, admin call returned OK after 8.9 ms
+  RESULT   unavailability (us): [32843, 16397, 11364, 12523, 9953, 7228, 6871, 6878, 7009, 12778] | median=11,364 us
+  RESULT   10 planned leader transfers | write unavailability ms: [32, 16, 11, 12, 9, 7, 6, 6, 7, 12] | median=11 max=32
+  RESULT   acknowledged writes=630,981, verified by read-back: missing=0 wrong=0, client retries=182
+##### crash failover x5
+  kill 1: SIGKILL leader node 0, restarted in 329 ms (READY node=0 recoveredEntries=16878 recoveryMs=101)
+  kill 2: SIGKILL leader node 1, restarted in 287 ms (READY node=1 recoveredEntries=110996 recoveryMs=130)
+  kill 3: SIGKILL leader node 0, restarted in 440 ms (READY node=0 recoveredEntries=5436 recoveryMs=229)
+  kill 4: SIGKILL leader node 1, restarted in 426 ms (READY node=1 recoveredEntries=93516 recoveryMs=257)
+  kill 5: SIGKILL leader node 0, restarted in 510 ms (READY node=0 recoveredEntries=200044 recoveryMs=317)
+  RESULT   unavailability (us): [332077, 456098, 551390, 340118, 333650] | median=340,118 us
+  RESULT   5 leader SIGKILLs | write unavailability ms: [332, 456, 551, 340, 333] | median=340 max=551
+  RESULT   acknowledged writes=477,247, verified by read-back: missing=0 wrong=0, client retries=5,480
+##### recovery: 1M-entry WAL replay (snapshots off)
+  load     ops=1,000,000 in 9.38s = 106,601 ops/s | latency us p50=3,037 p90=7,736 p99=30,185 p99.9=66,756 max=172,185 | errors=0
+  RESULT   snapshotThreshold=1,000,000,000,000: follower SIGKILLed with 167,888,990 bytes on disk; READY node=1 recoveredEntries=1000001 recoveryMs=405; process start->ready 527 ms
+  RESULT   restarted follower applied up to leader commit 1,000,001 after 1207 ms total
+##### recovery: snapshot + WAL tail
+  load     ops=1,000,000 in 9.80s = 102,037 ops/s | latency us p50=2,785 p90=8,796 p99=41,177 p99.9=113,360 max=206,784 | errors=0
+  RESULT   snapshotThreshold=200,000: follower SIGKILLed with 127,783,173 bytes on disk; READY node=1 recoveredEntries=197881 recoveryMs=595; process start->ready 716 ms
+  RESULT   restarted follower applied up to leader commit 1,000,001 after 929 ms total
+##### DONE

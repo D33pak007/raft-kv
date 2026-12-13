@@ -1,0 +1,8 @@
+== ReadIndex + transfers in nemesis
+transfers=6 leaseReads=0 LINEARIZABLE + CONVERGED | ops=8832 (writes=3498 reads=3578 cas=1756) nemesis=59 (crashes=10 partitions=18) elections=9 snapshots=22 installSnapshot=6 msgs=59973 dropped=2708 
+transfers=10 leaseReads=0 LINEARIZABLE + CONVERGED | ops=8535 (writes=3435 reads=3359 cas=1741) nemesis=58 (crashes=5 partitions=19) elections=4 snapshots=17 installSnapshot=8 msgs=62675 dropped=4243 
+transfers=5 leaseReads=0 LINEARIZABLE + CONVERGED | ops=8329 (writes=3293 reads=3310 cas=1726) nemesis=56 (crashes=7 partitions=19) elections=8 snapshots=16 installSnapshot=6 msgs=57157 dropped=3131 
+== LEASE READS + transfers in nemesis
+transfers=6 leaseReads=1366 LINEARIZABLE + CONVERGED | ops=11320 (writes=4548 reads=4530 cas=2242) nemesis=59 (crashes=10 partitions=18) elections=5 snapshots=31 installSnapshot=5 msgs=56073 dropped=2632 
+transfers=10 leaseReads=823 LINEARIZABLE + CONVERGED | ops=12534 (writes=5064 reads=4964 cas=2506) nemesis=58 (crashes=8 partitions=16) elections=2 snapshots=14 installSnapshot=4 msgs=66401 dropped=3879 
+transfers=5 leaseReads=1406 LINEARIZABLE + CONVERGED | ops=10047 (writes=3918 reads=4116 cas=2013) nemesis=56 (crashes=7 partitions=19) elections=11 snapshots=19 installSnapshot=6 msgs=48342 dropped=2365 

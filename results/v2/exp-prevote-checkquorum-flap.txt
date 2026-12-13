@@ -1,0 +1,12 @@
+== seed 1: 5 nodes, 1 follower isolated 1s / reconnected 1s, 10 flaps, 4 writers
+PreVote   CheckQuorum  |  leaders  termGain     writes   maxGap(ms) gaps>100ms(ms)
+off       off          |       11        62      28324          574           3256
+off       on           |       11        66      26524          958           4327
+on        off          |        1         0      34507           32              0
+on        on           |        1         0      34480           56              0
+== seed 2: 5 nodes, 1 follower isolated 1s / reconnected 1s, 10 flaps, 4 writers
+PreVote   CheckQuorum  |  leaders  termGain     writes   maxGap(ms) gaps>100ms(ms)
+off       off          |       11        67      27346          545           3862
+off       on           |       12        63      27323          691           4075
+on        off          |        1         0      34900           11              0
+on        on           |        1         0      35018            9              0

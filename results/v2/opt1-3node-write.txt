@@ -1,0 +1,12 @@
+  RESULT   ops=1,000,000 in 12.17s = 82,176 ops/s | latency us p50=3,743 p90=9,562 p99=48,502 p99.9=199,443 max=337,417 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=7,927 -> 126.2 writes per fsync (group commit)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (1792 ms in background) log=199217 disk=98,408,166 bytes
+  RESULT   ops=1,000,000 in 12.94s = 77,283 ops/s | latency us p50=3,989 p90=9,487 p99=51,922 p99.9=186,188 max=387,342 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,284 -> 120.7 writes per fsync (group commit)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (1815 ms in background) log=199580 disk=98,377,042 bytes
+  RESULT   ops=1,000,000 in 13.07s = 76,531 ops/s | latency us p50=4,014 p90=9,825 p99=61,502 p99.9=139,755 max=272,543 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=8,048 -> 124.3 writes per fsync (group commit)
+  node 0: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2330 ms in background) log=199529 disk=98,380,897 bytes

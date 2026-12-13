@@ -1,0 +1,32 @@
+== window=1 (in flight = 8)
+  RESULT   ops=400,000 in 39.19s = 10,207 ops/s | latency us p50=659 p90=976 p99=2,757 p99.9=9,096 max=98,381 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=175,068 -> 2.3 writes per fsync (group commit)
+== window=2 (in flight = 16)
+  RESULT   ops=400,000 in 25.64s = 15,599 ops/s | latency us p50=826 p90=1,249 p99=4,477 p99.9=14,365 max=125,838 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=92,786 -> 4.3 writes per fsync (group commit)
+== window=4 (in flight = 32)
+  RESULT   ops=400,000 in 16.97s = 23,569 ops/s | latency us p50=1,020 p90=1,671 p99=6,915 p99.9=21,923 max=92,969 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=48,109 -> 8.3 writes per fsync (group commit)
+== window=8 (in flight = 64)
+  RESULT   ops=400,000 in 10.43s = 38,345 ops/s | latency us p50=1,167 p90=2,260 p99=9,384 p99.9=32,145 max=114,553 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=25,022 -> 16.0 writes per fsync (group commit)
+== window=16 (in flight = 128)
+  RESULT   ops=400,000 in 7.66s = 52,218 ops/s | latency us p50=1,586 p90=3,762 p99=15,955 p99.9=35,997 max=191,921 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=13,145 -> 30.4 writes per fsync (group commit)
+== window=32 (in flight = 256)
+  RESULT   ops=400,000 in 5.80s = 68,973 ops/s | latency us p50=2,231 p90=6,301 p99=23,604 p99.9=62,628 max=110,434 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=6,616 -> 60.5 writes per fsync (group commit)
+== window=64 (in flight = 512)
+  RESULT   ops=400,000 in 4.22s = 94,835 ops/s | latency us p50=3,272 p90=9,627 p99=34,978 p99.9=80,729 max=85,580 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=3,543 -> 112.9 writes per fsync (group commit)
+== window=128 (in flight = 1024)
+  RESULT   ops=400,000 in 4.45s = 89,967 ops/s | latency us p50=7,134 p90=17,727 p99=67,565 p99.9=134,374 max=139,597 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  leader fsyncs=1,664 -> 240.4 writes per fsync (group commit)

@@ -1,0 +1,32 @@
+== snapshotChunkSync=false run=1
+  RESULT   ops=1,000,000 in 15.73s = 63,584 ops/s | latency us p50=5,443 p90=12,321 p99=56,965 p99.9=187,955 max=327,389 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 297,038 us (4 events, 294,380 us handling) | iterations >20ms: 27
+          worst phases: fsync 58,750 us | apply 82,360 us | snapshot capture 8,081 us | snapshot install 86,771 us | worst iteration used 62842 us of CPU
+          leaseReads=0 elections=0 | worst loop iteration 232,998 us (1 events, 232,994 us handling) | iterations >20ms: 37
+          worst phases: fsync 160,511 us | apply 149,493 us | snapshot capture 15,061 us | snapshot install 50,598 us | worst iteration used 58369 us of CPU
+          leaseReads=0 elections=0 | worst loop iteration 222,299 us (3 events, 221,391 us handling) | iterations >20ms: 33
+          worst phases: fsync 121,355 us | apply 201,074 us | snapshot capture 75,189 us | snapshot install 64,784 us | worst iteration used 53326 us of CPU
+== snapshotChunkSync=false run=2
+  RESULT   ops=1,000,000 in 14.55s = 68,725 ops/s | latency us p50=4,672 p90=10,875 p99=60,159 p99.9=245,826 max=318,307 | errors=0
+          leaseReads=0 elections=1 | worst loop iteration 298,290 us (1 events, 298,286 us handling) | iterations >20ms: 36
+          worst phases: fsync 129,641 us | apply 195,861 us | snapshot capture 143,472 us | snapshot install 50,704 us | worst iteration used 95281 us of CPU
+          leaseReads=0 elections=1 | worst loop iteration 286,581 us (258 events, 286,054 us handling) | iterations >20ms: 25
+          worst phases: fsync 124,891 us | apply 101,588 us | snapshot capture 17,256 us | snapshot install 51,878 us | worst iteration used 80564 us of CPU
+          leaseReads=0 elections=0 | worst loop iteration 215,188 us (1 events, 215,174 us handling) | iterations >20ms: 35
+          worst phases: fsync 214,934 us | apply 177,668 us | snapshot capture 18,128 us | snapshot install 65,729 us | worst iteration used 60428 us of CPU
+== snapshotChunkSync=true run=1
+  RESULT   ops=1,000,000 in 14.74s = 67,837 ops/s | latency us p50=4,773 p90=11,106 p99=66,510 p99.9=209,876 max=291,683 | errors=0
+          leaseReads=0 elections=2 | worst loop iteration 281,264 us (130 events, 280,209 us handling) | iterations >20ms: 31
+          worst phases: fsync 201,573 us | apply 88,979 us | snapshot capture 5,247 us | snapshot install 56,326 us | worst iteration used 78070 us of CPU
+          leaseReads=0 elections=1 | worst loop iteration 417,434 us (3 events, 416,458 us handling) | iterations >20ms: 30
+          worst phases: fsync 200,502 us | apply 205,750 us | snapshot capture 12,723 us | snapshot install 49,326 us | worst iteration used 132318 us of CPU
+          leaseReads=0 elections=1 | worst loop iteration 334,136 us (1 events, 334,131 us handling) | iterations >20ms: 32
+          worst phases: fsync 89,567 us | apply 158,984 us | snapshot capture 34,434 us | snapshot install 219,469 us | worst iteration used 54683 us of CPU
+== snapshotChunkSync=true run=2
+  RESULT   ops=1,000,000 in 13.63s = 73,360 ops/s | latency us p50=4,275 p90=11,082 p99=47,234 p99.9=245,108 max=417,497 | errors=0
+          leaseReads=0 elections=0 | worst loop iteration 311,499 us (1 events, 311,494 us handling) | iterations >20ms: 31
+          worst phases: fsync 107,072 us | apply 135,117 us | snapshot capture 14,923 us | snapshot install 54,928 us | worst iteration used 69121 us of CPU
+          leaseReads=0 elections=1 | worst loop iteration 244,930 us (1 events, 244,846 us handling) | iterations >20ms: 21
+          worst phases: fsync 131,818 us | apply 169,065 us | snapshot capture 7,145 us | snapshot install 72,491 us | worst iteration used 57504 us of CPU
+          leaseReads=0 elections=0 | worst loop iteration 291,174 us (2 events, 290,889 us handling) | iterations >20ms: 25
+          worst phases: fsync 94,018 us | apply 118,130 us | snapshot capture 9,142 us | snapshot install 41,984 us | worst iteration used 85312 us of CPU

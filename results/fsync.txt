@@ -1,0 +1,1 @@
+fsync (4 KiB append + force): p50=90us p99=753us max=2520us

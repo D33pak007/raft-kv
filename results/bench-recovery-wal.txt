@@ -1,0 +1,3 @@
+  load     ops=1,000,000 in 13.56s = 73,726 ops/s | latency us p50=5,091 p90=10,383 p99=38,259 p99.9=81,987 max=161,802 | errors=0
+  RESULT   snapshotThreshold=1,000,000,000,000: follower SIGKILLed with 167,888,990 bytes on disk; READY node=1 recoveredEntries=1000001 recoveryMs=724; process start->ready 883 ms
+  RESULT   restarted follower applied up to leader commit 1,000,001 after 1900 ms total

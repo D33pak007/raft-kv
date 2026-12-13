@@ -1,0 +1,20 @@
+== default 300-600
+cluster=3 nodes, leader=0, ops=1,000,000, value=100B, clients=8 x window 64, keyspace=1,000,000, reads=0%
+  RESULT   ops=1,000,000 in 11.17s = 89,549 ops/s | latency us p50=3,192 p90=8,693 p99=49,398 p99.9=198,273 max=254,417 | errors=0
+  leader stable: true (term 1 -> 1, role now LEADER)
+  node 0: role=LEADER commit=1000001 applied=1000001 snapshots=4 (2190 ms in background) log=199394 disk=98,385,566 bytes
+          leaseReads=0 elections=1 | worst loop iteration 85,656 us (11 events, 3 us handling) | iterations >20ms: 29
+  node 1: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2188 ms in background) log=199394 disk=98,385,566 bytes
+          leaseReads=0 elections=0 | worst loop iteration 269,388 us (2 events, 41 us handling) | iterations >20ms: 25
+  node 2: role=FOLLOWER commit=1000001 applied=1000001 snapshots=4 (2197 ms in background) log=198882 disk=98,326,373 bytes
+          leaseReads=0 elections=0 | worst loop iteration 138,679 us (2 events, 60 us handling) | iterations >20ms: 35
+== 50-100
+cluster=3 nodes, leader=0, ops=1,000,000, value=100B, clients=8 x window 64, keyspace=1,000,000, reads=0%
+  RESULT   ops=1,000,000 in 5.33s = 187,590 ops/s | latency us p50=1,177 p90=5,406 p99=24,479 p99.9=73,225 max=113,762 | errors=799437
+  leader stable: false (term 1 -> 2, role now FOLLOWER)
+  node 0: role=FOLLOWER commit=201077 applied=201077 snapshots=1 (232 ms in background) log=1027 disk=21,545,002 bytes
+          leaseReads=0 elections=1 | worst loop iteration 56,880 us (369 events, 56,875 us handling) | iterations >20ms: 14
+  node 1: role=FOLLOWER commit=201077 applied=201077 snapshots=1 (385 ms in background) log=1027 disk=21,545,002 bytes
+          leaseReads=0 elections=1 | worst loop iteration 87,870 us (1 events, 15 us handling) | iterations >20ms: 16
+  node 2: role=LEADER commit=201077 applied=201077 snapshots=1 (348 ms in background) log=693 disk=21,520,990 bytes
+          leaseReads=0 elections=1 | worst loop iteration 96,020 us (5 events, 19 us handling) | iterations >20ms: 15

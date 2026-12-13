@@ -1,0 +1,13 @@
+  transfer 1: leader 0 -> 1, admin call returned OK after 6.7 ms
+  transfer 2: leader 1 -> 2, admin call returned OK after 4.7 ms
+  transfer 3: leader 2 -> 0, admin call returned OK after 8.9 ms
+  transfer 4: leader 0 -> 1, admin call returned OK after 3.4 ms
+  transfer 5: leader 1 -> 2, admin call returned OK after 4.2 ms
+  transfer 6: leader 2 -> 0, admin call returned OK after 5.4 ms
+  transfer 7: leader 0 -> 1, admin call returned OK after 3.7 ms
+  transfer 8: leader 1 -> 2, admin call returned OK after 1.5 ms
+  transfer 9: leader 2 -> 0, admin call returned OK after 2.7 ms
+  transfer 10: leader 0 -> 1, admin call returned OK after 5.3 ms
+  RESULT   unavailability (us): [21918, 11809, 12084, 6674, 10259, 7496, 9175, 7030, 6536, 9176] | median=9,176 us
+  RESULT   10 planned leader transfers | write unavailability ms: [21, 11, 12, 6, 10, 7, 9, 7, 6, 9] | median=9 max=21
+  RESULT   acknowledged writes=596,391, verified by read-back: missing=0 wrong=0, client retries=183
